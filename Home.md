@@ -1,5 +1,6 @@
 Welcome to the ioms wiki!
 # first line
+```bash
 |-
 |-
 |-
@@ -14,3 +15,4 @@ Welcome to the ioms wiki!
 |  |-LogOut
 |  |-AddUser
 |  |-ListUser
+```
